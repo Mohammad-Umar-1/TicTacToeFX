@@ -1,0 +1,41 @@
+.root {
+    -fx-background-color: #1e1e2f;
+}
+
+.button {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-background-color: #2d2d44;
+    -fx-text-fill: white;
+    -fx-border-color: #4e4e7e;
+    -fx-border-width: 2px;
+}
+
+.button:hover {
+    -fx-background-color: #3f3f6b;
+    -fx-cursor: hand;
+}
+
+.button:disabled {
+    -fx-opacity: 0.6;
+}
+
+.restart-button {
+    -fx-font-size: 14px;
+    -fx-background-color: #4caf50;
+    -fx-text-fill: white;
+}
+
+.restart-button:hover {
+    -fx-background-color: #43a047;
+}
+.menu-button {
+    -fx-font-size: 20px;
+}
+.button {
+    -fx-cursor: hand;
+}
+
+.menu-button {
+    -fx-font-size: 14px;
+}
